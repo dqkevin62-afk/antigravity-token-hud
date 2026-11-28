@@ -1,0 +1,8 @@
+hud/hud.pid
+hud/stats_live.json
+hud/stats_live.json.tmp
+hud_settings.json
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db

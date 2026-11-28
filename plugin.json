@@ -1,0 +1,12 @@
+{
+  "name": "token-hud",
+  "displayName": "Google Antigravity Token HUD by DQ",
+  "version": "1.0.0",
+  "description": "实时 Token 消耗 HUD 插件：提供 Antigravity 右侧监控面板与 Windows 左下角置顶悬浮小恶魔史莱姆 HUD，实时统计当前会话、近 5 小时与近 7 天的 Gemini 及 Claude/GPT Token 消耗。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "启动左下角置顶 Token HUD 悬浮窗",
+    "查看当前会话和近 5 小时的 Token 消耗统计",
+    "关闭桌面 Token HUD 悬浮窗"
+  ]
+}
